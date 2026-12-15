@@ -17,4 +17,4 @@ Right now I'm doing the UI/logo design and testing on a **Huawei P30 Lite (Mali)
 - **OpenGL ES / Vulkan (Android) & Metal (iOS)**
 - **PS3 Custom DNS & Co-op networking**
 
-Join the Discord to help out or test: https://discord.gg
+Join the Discord to help out or test: https://discord.gg/uAjXx9x23
