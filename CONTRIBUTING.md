@@ -14,4 +14,4 @@ Thanks for checking out this open-source fan project!
   - **iOS (Metal):** Only applies to `ArmyOfTwo-40thDay-RePort` (unsigned `.IPA`).
 
 ## Join the Team
-Open an issue/PR here or join Discord: https://discord.gg
+Open an issue/PR here or join Discord: https://discord.gg/uAjXx9x23
