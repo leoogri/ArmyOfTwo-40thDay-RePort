@@ -1,6 +1,6 @@
 #include <iostream>
 
 int main() {
-    std::cout << "[leoogri Studies] RePort Core Engine initialized." << std::endl;
+    std::cout << "[ArmyOfTwo-40thDay-RePort] Co-op core initialized." << std::endl;
     return 0;
 }
